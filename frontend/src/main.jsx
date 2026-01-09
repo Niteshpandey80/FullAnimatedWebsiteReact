@@ -7,6 +7,6 @@ import Stairs from './components/common/Stairs.jsx'
 createRoot(document.getElementById('root')).render(
     <BrowserRouter>
     <Stairs/>
-    <App />
+        <App />
     </BrowserRouter>
 )
